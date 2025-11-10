@@ -1,0 +1,490 @@
+/* Fuente moderna de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* 🔹 Aplicar fuente global */
+* {
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+/* Paleta “Nike-like”: mucho negro, toques blancos y aire */
+:root {
+  --dark: #111;
+  --dark-2: #1a1a1a;
+  --light: #f8f9fa;
+}
+
+/* Barra superior */
+.topbar {
+  background-color: #000;
+  color: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000 !important;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: white !important;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #ccc !important;
+}
+
+/* Quitar fondo blanco del toggle en móvil */
+.navbar-dark .navbar-toggler {
+  border: none;
+  background-color: transparent;
+}
+.navbar-dark .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-dark .btn-outline-light {
+  color: white;
+  border-color: white;
+}
+.navbar-dark .btn-outline-light:hover {
+  background-color: white;
+  color: #000;
+}
+
+/* Hero / Carrusel */
+.hero {
+  margin-top: 0; /* si el navbar es fijo, puede que quieras ajustar el margen superior */
+}
+
+.hero .carousel-item {
+  width: 100vw;
+  height: 100vh;
+}
+
+.hero .carousel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 18%;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.carousel-caption h2 {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .5);
+}
+
+.carousel-caption .btn.btn-light {
+  background-color: transparent !important;
+  color: white !important;
+  border: 2px solid white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.carousel-caption .btn.btn-light:hover {
+  background-color: white !important;
+  color: black !important;
+}
+
+/* Cards de producto */
+.product-card .card-title {
+  letter-spacing: .02em;
+}
+.product-card img {
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+/* --- FOOTER ACTUALIZADO --- */
+.footer {
+  background-color: var(--dark-2);
+  color: var(--light);
+  width: 100%;
+  position: relative;
+  bottom: 0;
+  padding: 2.5rem 0;
+  text-align: center;
+  font-size: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer h4 {
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.footer p {
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+
+.footer a {
+  color: #d32f2f;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #ff5555;
+}
+
+/* Redes sociales */
+.socials .social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  margin-left: 10px;
+  background: #222;
+  color: #fff;
+  text-decoration: none;
+  transition: transform .15s ease, background .2s ease;
+}
+.socials .social-link:hover {
+  transform: translateY(-2px);
+  background: #333;
+}
+
+/* Pequeña barra inferior del footer */
+.footer-bottom {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #888;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+}
+
+/* Modal estilo “Nike-like” */
+.modal-content {
+  border-radius: 1rem;
+}
+.modal-header {
+  border-bottom: 0;
+}
+.btn-outline-secondary {
+  border-color: #2a2a2a;
+}
+.btn-outline-secondary:hover {
+  background: #2a2a2a;
+  color: #fff;
+}
+
+.barra-promocional {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #d32f2f; /* Rojo vibrante */
+  color: white;
+  padding: 10px 0;
+  font-family: sans-serif;
+}
+
+.barra-promocional .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+}
+
+.barra-promocional i {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+/* Estilos para el hover animado de la card */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+/* Efecto zoom adicional sólo para la imagen dentro de la card */
+.product-card .card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* CTA Card */
+.cta-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 3rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  font-family: 'Poppins', sans-serif;
+}
+
+.cta-content {
+  flex: 1;
+  text-align: left;
+}
+
+.cta-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.cta-subtitle {
+  font-size: 1.2rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  background-color: #d32f2f;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.cta-btn:hover {
+  background-color: #b71c1c;
+  transform: scale(1.05);
+}
+
+.cta-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cta-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .cta-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .cta-content {
+    text-align: center;
+  }
+
+  .cta-title {
+    font-size: 2.2rem;
+  }
+
+  .cta-image {
+    margin-top: 2rem;
+  }
+}
+
+/* Triple panel */
+.triple-panel {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background-color: var(--dark);
+  color: var(--light);
+  flex-wrap: wrap;
+}
+
+.panel {
+  position: relative; /* necesario para el overlay */
+  background-color: var(--dark-2);
+  border-radius: 12px;
+  overflow: hidden;
+  flex: 1 1 300px;
+  max-width: 350px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.panel:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.panel-img-wrapper {
+  position: relative;
+}
+
+.panel-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.panel-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  padding: 0 1rem
+}
+
+/* Sección informativa estilo CTA con espejo */
+.mirror-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 3rem;
+  background: #f8f9fa;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+  flex-wrap: wrap;
+}
+
+.info-content {
+  flex: 1;
+  text-align: left;
+}
+
+.info-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.info-subtitle {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.info-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Espejo horizontal de la imagen + transición */
+.mirror-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transform: scaleX(-1);
+  display: block;
+  position: relative;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+/* Reflejo debajo de la imagen */
+.mirror-image::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to bottom, rgba(248, 249, 250, 0.3), rgba(248, 249, 250, 0));
+  transform: scaleY(-1);
+  border-radius: 10px;
+  pointer-events: none;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  opacity: 0.6;
+}
+
+/* Animación hover */
+.mirror-image:hover img {
+  transform: scaleX(-1) scale(1.05) rotateY(5deg); /* zoom + leve rotación */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.mirror-image:hover::after {
+  transform: scaleY(-1) scale(1.05); /* reflejo también se expande */
+  opacity: 0.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .mirror-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .info-content {
+    text-align: center;
+  }
+
+  .info-title {
+    font-size: 2rem;
+  }
+
+  .info-image {
+    margin-top: 2rem;
+  }
+
+  /* Opcional: quitar efecto espejo en móviles */
+  .mirror-image img {
+    transform: scaleX(1);
+  }
+
+  .mirror-image::after {
+    display: none;
+  }
+}
+
+.product-section {
+  background-color: #f8f9fa;
+}
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.product-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
